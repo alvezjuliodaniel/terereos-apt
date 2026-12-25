@@ -5,26 +5,26 @@ Origin: TerereOS
 Label: TerereOS
 Suite: stable
 Codename: trixie
-Date: Fri, 25 Dec 2026 13:33:45 UTC
+Date: Fri, 25 Dec 2026 14:08:21 UTC
 Architectures: amd64
 Components: main
 Description: Tereré OS: paquetes propios para Debian 13 (trixie)
 MD5Sum:
- 82efbf2db715378e6bc98e8bfb5950e6 37911 main/binary-amd64/Packages
- a2aab8c76c40dea69e00aabde8175ca0 12474 main/binary-amd64/Packages.gz
+ 607880595a0f1096a7153c6bf7524758 37911 main/binary-amd64/Packages
+ 2b5be4641f54903d0727d74862e7a9bd 12481 main/binary-amd64/Packages.gz
  1bcb93b0ac7581671f0be48c27ac0a7d 151 main/binary-amd64/Release
 SHA1:
- a1d04c394ace5876c9675f88216a9189cda560b2 37911 main/binary-amd64/Packages
- 5402ab648baaf60651148c6d0653666bd6aacd47 12474 main/binary-amd64/Packages.gz
+ 6077ce62c4b12d9831b98b8dac3f95699298457f 37911 main/binary-amd64/Packages
+ e1ceda82e60140c61076855f4caa775419263cfe 12481 main/binary-amd64/Packages.gz
  339eff192a25e5fc3105b10e66d3b431ce1ac392 151 main/binary-amd64/Release
 SHA256:
- da40d6bbc36c62f1d90c39141ceef677985f4e851fc52ffe7da0e8d32236c27c 37911 main/binary-amd64/Packages
- 3eecde04b0f1887b41900024bf22e999567acdd3f96d210b4cf3d927482b0ff4 12474 main/binary-amd64/Packages.gz
+ dfcc291694393488d9e559624423fcff6ef625ec3d8015ae06fda821121dfc42 37911 main/binary-amd64/Packages
+ 4796aa5719ad3a92738c65e6e9b6018ee3dcdabb5e9eb331592c9c894044c1fa 12481 main/binary-amd64/Packages.gz
  b8ef6a51b9145c9f55522bfa1b9af7dcb3304478074474d75e79e36d656412a1 151 main/binary-amd64/Release
 -----BEGIN PGP SIGNATURE-----
 
-iHUEARYKAB0WIQR9OcRjF6gTZGLxyP31gIUu7Q+dtQUCay5wuQAKCRD1gIUu7Q+d
-tftsAQCMjB6TnIBQ7yma5BYN6WZaXosOABrdBcTtn3s+IjzLMAD+K9PGSGi9rdZO
-7nPphegBx2fiRBPA7wAzNl3VouogdAo=
-=X9MX
+iHUEARYKAB0WIQR9OcRjF6gTZGLxyP31gIUu7Q+dtQUCay541QAKCRD1gIUu7Q+d
+tY0HAQDN6zhaVUImGJsEP8Q8DXkwEYw7K8fFWJyHSj6+JbuZ8QEAk5Yyp08vwZUQ
+T+mGAGcjUFGaMC3+vghWB2EEnc3ZPgg=
+=gJue
 -----END PGP SIGNATURE-----
