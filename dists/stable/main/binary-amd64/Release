@@ -1,0 +1,6 @@
+Archive: stable
+Component: main
+Origin: TerereOS
+Label: TerereOS
+Architecture: amd64
+Description: Tereré OS: paquetes propios para Debian 13 (trixie)

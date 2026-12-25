@@ -1,0 +1,30 @@
+-----BEGIN PGP SIGNED MESSAGE-----
+Hash: SHA512
+
+Origin: TerereOS
+Label: TerereOS
+Suite: stable
+Codename: trixie
+Date: Fri, 25 Dec 2026 13:33:45 UTC
+Architectures: amd64
+Components: main
+Description: Tereré OS: paquetes propios para Debian 13 (trixie)
+MD5Sum:
+ 82efbf2db715378e6bc98e8bfb5950e6 37911 main/binary-amd64/Packages
+ a2aab8c76c40dea69e00aabde8175ca0 12474 main/binary-amd64/Packages.gz
+ 1bcb93b0ac7581671f0be48c27ac0a7d 151 main/binary-amd64/Release
+SHA1:
+ a1d04c394ace5876c9675f88216a9189cda560b2 37911 main/binary-amd64/Packages
+ 5402ab648baaf60651148c6d0653666bd6aacd47 12474 main/binary-amd64/Packages.gz
+ 339eff192a25e5fc3105b10e66d3b431ce1ac392 151 main/binary-amd64/Release
+SHA256:
+ da40d6bbc36c62f1d90c39141ceef677985f4e851fc52ffe7da0e8d32236c27c 37911 main/binary-amd64/Packages
+ 3eecde04b0f1887b41900024bf22e999567acdd3f96d210b4cf3d927482b0ff4 12474 main/binary-amd64/Packages.gz
+ b8ef6a51b9145c9f55522bfa1b9af7dcb3304478074474d75e79e36d656412a1 151 main/binary-amd64/Release
+-----BEGIN PGP SIGNATURE-----
+
+iHUEARYKAB0WIQR9OcRjF6gTZGLxyP31gIUu7Q+dtQUCay5wuQAKCRD1gIUu7Q+d
+tftsAQCMjB6TnIBQ7yma5BYN6WZaXosOABrdBcTtn3s+IjzLMAD+K9PGSGi9rdZO
+7nPphegBx2fiRBPA7wAzNl3VouogdAo=
+=X9MX
+-----END PGP SIGNATURE-----
