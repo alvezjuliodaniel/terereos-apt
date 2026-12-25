@@ -41,6 +41,8 @@ if [ -f "$1" ]; then
             [ -f "$viejo" ] || continue
             git rm -q --ignore-unmatch "$viejo" 2>/dev/null || true; rm -f "$viejo"
         done
+        # git rm borra también la carpeta si queda vacía.
+        mkdir -p "$dir"
         git mv -f "$deb" "$dir/" 2>/dev/null || mv "$deb" "$dir/"
         echo "  $pkg $ver $arq"
     done
