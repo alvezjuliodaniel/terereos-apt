@@ -1,0 +1,6 @@
+Archive: stable
+Component: main
+Origin: YvyRust
+Label: YvyRust
+Architecture: amd64
+Description: YvyRust OS: paquetes propios para Debian 13 (trixie)

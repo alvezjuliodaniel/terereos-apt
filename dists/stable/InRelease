@@ -1,0 +1,30 @@
+-----BEGIN PGP SIGNED MESSAGE-----
+Hash: SHA512
+
+Origin: YvyRust
+Label: YvyRust
+Suite: stable
+Codename: trixie
+Date: Fri, 25 Dec 2026 00:01:31 UTC
+Architectures: amd64
+Components: main
+Description: YvyRust OS: paquetes propios para Debian 13 (trixie)
+MD5Sum:
+ 397ead5872b84c996d63f743aadf7af5 37078 main/binary-amd64/Packages
+ a641d7f33c6c5f286163fb581acc012c 12382 main/binary-amd64/Packages.gz
+ ec9b92b703aa3d062d1aacd74d7bd7de 149 main/binary-amd64/Release
+SHA1:
+ c818e16e89e99a0581f149cf75d5aa205aae7877 37078 main/binary-amd64/Packages
+ 3064c1cb12e1530679dfe7b239abbb3143f87511 12382 main/binary-amd64/Packages.gz
+ a807807043093f5237c983f21d7c5dfd848d9df2 149 main/binary-amd64/Release
+SHA256:
+ 4d8a422eea67c5ed51e557badb40bee7bf0bdb617d435a826ccd49585f7c722c 37078 main/binary-amd64/Packages
+ 26430c5fae877b5b59bd258e3fe31a14ab6266fa57d033960e5cb6da5d8c7fb5 12382 main/binary-amd64/Packages.gz
+ fdfd0bda21971e92f77e5de797a3c62c18aaa861b8c6f7f13a76691db079c422 149 main/binary-amd64/Release
+-----BEGIN PGP SIGNATURE-----
+
+iHUEARYKAB0WIQSYIWqafWYaqN5HEQnWCjXw/O1iqgUCay2yWwAKCRDWCjXw/O1i
+qsEvAP471Vk6TNosgQ+iFKNEN8i29L6+tuucVp9WIk8uBi7+CQEAus0bSOC5F46n
+hGgL1LOmtjfmi8PIcCvmBjsoJwpNaQ4=
+=/Juz
+-----END PGP SIGNATURE-----
