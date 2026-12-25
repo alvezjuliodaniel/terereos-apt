@@ -106,5 +106,8 @@ git --no-pager log --oneline -1
 if [ "${SIN_PUSH:-0}" != 1 ]; then
     printf '¿Subir a GitHub? [s/N] '
     read -r r
-    [ "$r" = s ] && git push
+    case "$r" in
+        [sS]*) git push ;;
+        *) echo "No se subió. Para subirlo: git push" ;;
+    esac
 fi
