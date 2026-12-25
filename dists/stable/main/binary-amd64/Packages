@@ -327,17 +327,17 @@ Description: Juegos de YvyRust: Buscaminas, Solitario, FreeCell y Spider
  doble clic, deshacer y estadísticas. Naipes y dibujos propios.
 
 Package: yvyrust-greeter
-Version: 1.0.0~alpha.1-1
+Version: 1.0.0~alpha.1-2
 Architecture: amd64
 Maintainer: Julio Daniel Alvez <alvezjuliodaniel@gmail.com>
-Installed-Size: 6063
+Installed-Size: 6064
 Depends: greetd, libc6 (>= 2.39), libpam-modules, libpam-runtime, libpam0g (>= 0.99.7.1), libxkbcommon0 (>= 0.5.0)
 Recommends: yvyrust-comp (>= 1.0.0~alpha.1)
-Filename: pool/main/y/yvyrust-greeter/yvyrust-greeter_1.0.0~alpha.1-1_amd64.deb
-Size: 1950188
-MD5sum: 4e6734b16598e755fa459c3ffa3dbba2
-SHA1: 32175293ed46a018933f562f34a19e24071a558b
-SHA256: 9b443108bc2d79e3c138679655713115625b04b79d5d92aca365c5b4fc4848c1
+Filename: pool/main/y/yvyrust-greeter/yvyrust-greeter_1.0.0~alpha.1-2_amd64.deb
+Size: 1950700
+MD5sum: fd62d65a3a48c0b980022a58dd05beee
+SHA1: eed35ae664868ff3b8275f6f63cd5af1384037cc
+SHA256: 281e5b4e0ad28edeb7d16f8559736eb3676ee5b6384168a76638871d8eb74a1c
 Section: x11
 Priority: optional
 Description: Inicio y bloqueo de sesión de YvyRust
