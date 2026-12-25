@@ -1,10 +1,10 @@
 #!/bin/sh
-# Publica en el repositorio apt de YvyRust los .deb que esperan en entrante/
-# y firma los índices con la clave de YvyRust (la privada no sale de la
+# Publica en el repositorio apt de Tereré OS los .deb que esperan en entrante/
+# y firma los índices con la clave de Tereré OS (la privada no sale de la
 # máquina de Julio).
 #
-# Uso, desde la raíz de yvyrust-apt:
-#   export GNUPGHOME=~/.yvyrust-gnupg
+# Uso, desde la raíz de terereos-apt:
+#   export GNUPGHOME=~/.terereos-gnupg
 #   scripts/publicar-entrante.sh            (pregunta antes del push)
 #   SIN_PUSH=1 scripts/publicar-entrante.sh (solo arma y firma)
 #   SIN_FIRMA=1 SIN_PUSH=1 ...              (solo índices, para probar)
@@ -18,7 +18,7 @@ cd "$(dirname "$0")/.."
 
 SUITE=trixie
 ARQS=${ARQS:-"amd64"}
-DESC="YvyRust OS: paquetes propios para Debian 13 (trixie)"
+DESC="Tereré OS: paquetes propios para Debian 13 (trixie)"
 
 [ "${SIN_PUSH:-0}" = 1 ] || git pull --ff-only
 if [ "${SIN_FIRMA:-0}" != 1 ]; then
@@ -33,7 +33,7 @@ if [ -f "$1" ]; then
         pkg=$(dpkg-deb -f "$deb" Package)
         arq=$(dpkg-deb -f "$deb" Architecture)
         ver=$(dpkg-deb -f "$deb" Version)
-        case "$pkg" in yvyrust*) ;; *) echo "No es un paquete de YvyRust: $deb" >&2; exit 1 ;; esac
+        case "$pkg" in terereos*) ;; *) echo "No es un paquete de Tereré OS: $deb" >&2; exit 1 ;; esac
         l=$(printf %s "$pkg" | cut -c1)
         dir="pool/main/$l/$pkg"
         mkdir -p "$dir"
@@ -56,7 +56,7 @@ rm -rf "dists/$SUITE"
 for a in $ARQS; do
     D="dists/$SUITE/main/binary-$a"
     mkdir -p "$D"
-    printf 'Archive: stable\nComponent: main\nOrigin: YvyRust\nLabel: YvyRust\nArchitecture: %s\nDescription: %s\n' \
+    printf 'Archive: stable\nComponent: main\nOrigin: TerereOS\nLabel: TerereOS\nArchitecture: %s\nDescription: %s\n' \
         "$a" "$DESC" > "$D/Release"
     dpkg-scanpackages -m -a "$a" pool /dev/null 2>/dev/null > "$D/Packages"
     gzip -9nc "$D/Packages" > "$D/Packages.gz"
@@ -69,7 +69,7 @@ files = []
 for a in arqs:
     files += ['main/binary-%s/%s' % (a, f) for f in ('Packages', 'Packages.gz', 'Release')]
 fecha = email.utils.formatdate(usegmt=True).replace('GMT', 'UTC')
-out = ('Origin: YvyRust\nLabel: YvyRust\nSuite: stable\nCodename: %s\nDate: %s\n'
+out = ('Origin: TerereOS\nLabel: TerereOS\nSuite: stable\nCodename: %s\nDate: %s\n'
        'Architectures: %s\nComponents: main\nDescription: %s\n') % (s, fecha, ' '.join(arqs), desc)
 for nombre, alg in (('MD5Sum', 'md5'), ('SHA1', 'sha1'), ('SHA256', 'sha256')):
     out += nombre + ':\n'
@@ -89,9 +89,9 @@ rm -rf dists/stable && cp -r "dists/$SUITE" dists/stable
 
 # 4) Clave pública y paquete del keyring en la raíz (para instalar a mano).
 if [ "${SIN_FIRMA:-0}" != 1 ]; then
-    gpg --armor --export "$FIRMA" > yvyrust-archive-keyring.asc
-    kr=$(find pool -name 'yvyrust-archive-keyring_*_all.deb' | sort -V | tail -1)
-    [ -z "$kr" ] || cp "$kr" yvyrust-archive-keyring.deb
+    gpg --armor --export "$FIRMA" > terereos-archive-keyring.asc
+    kr=$(find pool -name 'terereos-archive-keyring_*_all.deb' | sort -V | tail -1)
+    [ -z "$kr" ] || cp "$kr" terereos-archive-keyring.deb
 fi
 
 resumen=$(for a in $ARQS; do
