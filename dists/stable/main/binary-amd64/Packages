@@ -1,17 +1,17 @@
 Package: terereos
-Version: 1.0.0~alpha.2-1
+Version: 1.0.0~alpha.3-1
 Architecture: amd64
 Maintainer: Julio Daniel Alvez <alvezjuliodaniel@gmail.com>
-Installed-Size: 72171
-Depends: avahi-daemon, avahi-utils, dbus-user-session, fonts-noto-core, gvfs-backends, gvfs-fuse, libc6 (>= 2.34), libc6 (>= 2.39), libnss-mdns, libxkbcommon0 (>= 0.5.0), shared-mime-info, smbclient, systemd, tar, terereos-actividades-applet (>= 1.0.0~alpha.2), terereos-comp (>= 1.0.0~alpha.2) | labwc (>= 0.8), terereos-energia-applet (>= 1.0.0~alpha.2), terereos-nm-applet (>= 1.0.0~alpha.2), terereos-vol-applet (>= 1.0.0~alpha.2), udisks2, x11-xserver-utils, xdg-desktop-portal, xdg-desktop-portal-gtk, xdg-desktop-portal-wlr, xdg-user-dirs, xdg-utils, xwayland
-Recommends: labwc (>= 0.8), terereos-cmd | x-terminal-emulator, pipewire-bin | pulseaudio-utils, hicolor-icon-theme, adwaita-icon-theme, pipewire-pulse | pulseaudio, upower, network-manager, terereos-greeter (>= 1.0.0~alpha.2), swaylock, swayidle, gnome-keyring, libpam-gnome-keyring, libglib2.0-bin, dconf-gsettings-backend | gsettings-backend, qt6-gtk-platformtheme, qt5-gtk-platformtheme, at-spi2-core, power-profiles-daemon, wlopm, pci.ids, usb.ids, kmod, wl-clipboard, fdisk, e2fsprogs, dosfstools, exfatprogs, ntfs-3g, accountsservice, locales, systemd-timesyncd | time-daemon, wtype, cups, cups-client, cups-bsd, printer-driver-cups-pdf, qt-style-kvantum | qt6-style-kvantum | qt5-style-kvantum, playerctl, libarchive-tools
+Installed-Size: 82790
+Depends: avahi-daemon, avahi-utils, dbus-user-session, fonts-noto-core, gvfs-backends, gvfs-fuse, libc6 (>= 2.34), libc6 (>= 2.39), libnss-mdns, libxkbcommon0 (>= 0.5.0), shared-mime-info, smbclient, systemd, tar, terereos-actividades-applet (>= 1.0.0~alpha.3), terereos-comp (>= 1.0.0~alpha.3) | labwc (>= 0.8), terereos-energia-applet (>= 1.0.0~alpha.3), terereos-nm-applet (>= 1.0.0~alpha.3), terereos-vol-applet (>= 1.0.0~alpha.3), udisks2, x11-xserver-utils, xdg-desktop-portal, xdg-desktop-portal-gtk, xdg-desktop-portal-wlr, xdg-user-dirs, xdg-utils, xwayland
+Recommends: labwc (>= 0.8), terereos-cmd | x-terminal-emulator, pipewire-bin | pulseaudio-utils, hicolor-icon-theme, adwaita-icon-theme, pipewire-pulse | pulseaudio, upower, network-manager, terereos-greeter (>= 1.0.0~alpha.3), swaylock, swayidle, gnome-keyring, libpam-gnome-keyring, libglib2.0-bin, dconf-gsettings-backend | gsettings-backend, qt6-gtk-platformtheme, qt5-gtk-platformtheme, at-spi2-core, power-profiles-daemon, wlopm, pci.ids, usb.ids, kmod, wl-clipboard, fdisk, e2fsprogs, dosfstools, exfatprogs, ntfs-3g, accountsservice, locales, systemd-timesyncd | time-daemon, wtype, cups, cups-client, cups-bsd, printer-driver-cups-pdf, qt-style-kvantum | qt6-style-kvantum | qt5-style-kvantum, playerctl, libarchive-tools
 Suggests: bluez, 7zip | p7zip-full, orca, ufw, timeshift | backintime-qt | deja-dup, terereos-apps, pavucontrol | pavucontrol-qt, network-manager-gnome, libnotify-bin, pcmanfm-qt, featherpad, lximage-qt, mpv, firefox-esr
 Provides: notification-daemon
-Filename: pool/main/t/terereos/terereos_1.0.0~alpha.2-1_amd64.deb
-Size: 13929648
-MD5sum: 14d4f191dbae592cd4e5063899b9b681
-SHA1: b8376c92f1e5f895f0a6d3f736a5155721937c3a
-SHA256: fed2a06db44422e7f2bd324388ae2251fd110b248c8cb3ffe651ceecd9847538
+Filename: pool/main/t/terereos/terereos_1.0.0~alpha.3-1_amd64.deb
+Size: 24190144
+MD5sum: d54f8585a333acfe4b5c6d1a47f690bb
+SHA1: 6c1d5814d545a736bab7fed0e632a95e136751ba
+SHA256: 3ab255223e8e17c0fc926eefb0958102ab9f3c3beffdac9bc03ba9867a5ca286
 Section: x11
 Priority: optional
 Description: Escritorio Tereré OS: entorno de escritorio clásico sobre Wayland
@@ -30,16 +30,16 @@ Description: Escritorio Tereré OS: entorno de escritorio clásico sobre Wayland
  Opciones de carpeta).
 
 Package: terereos-actividades-applet
-Version: 1.0.0~alpha.2-1
+Version: 1.0.0~alpha.3-1
 Architecture: amd64
 Maintainer: Julio Daniel Alvez <alvezjuliodaniel@gmail.com>
-Installed-Size: 4996
+Installed-Size: 5185
 Depends: libc6 (>= 2.39), libxkbcommon0 (>= 0.5.0)
-Filename: pool/main/t/terereos-actividades-applet/terereos-actividades-applet_1.0.0~alpha.2-1_amd64.deb
-Size: 1590132
-MD5sum: b6fef70bce237467c53062855ee976d6
-SHA1: cf430d29a171918df7fda074dc5129247947165e
-SHA256: 1a1b72f943e13d71b285b6e2f2966bd75a17a5dcb4f08626f81b261d35fa50de
+Filename: pool/main/t/terereos-actividades-applet/terereos-actividades-applet_1.0.0~alpha.3-1_amd64.deb
+Size: 1700528
+MD5sum: 64428a6ca0395c6d1ddd8c9a47fd8afc
+SHA1: ba7dbbe8b2bffb44f3c22fc862b083c9775fd637
+SHA256: 514251c90a91524b83ecf091405062b250ddffb84d5081dfff0ddd954297282d
 Section: utils
 Priority: optional
 Description: Centro de actividades de Tereré OS: banderita en la bandeja y globo de
@@ -49,17 +49,17 @@ Description: Centro de actividades de Tereré OS: banderita en la bandeja y glob
  problema importante.
 
 Package: terereos-admin
-Version: 1.0.0~alpha.2-1
+Version: 1.0.0~alpha.3-1
 Architecture: amd64
 Maintainer: Julio Daniel Alvez <alvezjuliodaniel@gmail.com>
-Installed-Size: 38923
-Depends: e2fsprogs, libc6 (>= 2.39), libxkbcommon0 (>= 0.5.0), systemd, terereos (>= 1.0.0~alpha.2), util-linux
+Installed-Size: 40470
+Depends: e2fsprogs, libc6 (>= 2.39), libxkbcommon0 (>= 0.5.0), systemd, terereos (>= 1.0.0~alpha.3), util-linux
 Recommends: memtest86+, libnotify-bin, dosfstools, exfatprogs, ntfs-3g, pci.ids, usb.ids, cups-client
-Filename: pool/main/t/terereos-admin/terereos-admin_1.0.0~alpha.2-1_amd64.deb
-Size: 6661284
-MD5sum: cec7fad1413a6114ca62012f4ae2a4ff
-SHA1: 9731ee0891b4612832253ba5f28bc453961a53ee
-SHA256: 88bab3a40b50a74d7aff915227040c2d0b44c6ce65de6555f41320469f84fe7a
+Filename: pool/main/t/terereos-admin/terereos-admin_1.0.0~alpha.3-1_amd64.deb
+Size: 6958792
+MD5sum: f50ba183692bd9431d0663bdb3bfe900
+SHA1: 535eea5a62e32a1614040c600dc57f5ff2b573a9
+SHA256: 894c794ab6387cedd199bc9f56e9910004187caf81b99743eebd446322066797
 Section: admin
 Priority: optional
 Description: Herramientas administrativas de Tereré OS: Visor de eventos, Servicios,
@@ -75,19 +75,19 @@ Description: Herramientas administrativas de Tereré OS: Visor de eventos, Servi
  reúne.
 
 Package: terereos-apps
-Version: 1.0.0~alpha.2-1
+Version: 1.0.0~alpha.3-1
 Architecture: amd64
 Maintainer: Julio Daniel Alvez <alvezjuliodaniel@gmail.com>
 Installed-Size: 20
-Depends: terereos-admin (>= 1.0.0~alpha.2), terereos-appwiz (>= 1.0.0~alpha.2), terereos-ayuda (>= 1.0.0~alpha.2), terereos-bt (>= 1.0.0~alpha.2), terereos-calc (>= 1.0.0~alpha.2), terereos-charmap (>= 1.0.0~alpha.2), terereos-games (>= 1.0.0~alpha.2), terereos-herramientas (>= 1.0.0~alpha.2), terereos-installer (>= 1.0.0~alpha.2), terereos-lector (>= 1.0.0~alpha.2), terereos-mediaplayer (>= 1.0.0~alpha.2), terereos-notas (>= 1.0.0~alpha.2), terereos-notepad (>= 1.0.0~alpha.2), terereos-osk (>= 1.0.0~alpha.2), terereos-paint (>= 1.0.0~alpha.2), terereos-photos (>= 1.0.0~alpha.2), terereos-regedit (>= 1.0.0~alpha.2), terereos-snip (>= 1.0.0~alpha.2), terereos-software (>= 1.0.0~alpha.2), terereos-taskmgr (>= 1.0.0~alpha.2), terereos-wordpad (>= 1.0.0~alpha.2)
-Recommends: terereos-winrun (>= 1.0.0~alpha.2)
+Depends: terereos-admin (>= 1.0.0~alpha.3), terereos-appwiz (>= 1.0.0~alpha.3), terereos-ayuda (>= 1.0.0~alpha.3), terereos-bt (>= 1.0.0~alpha.3), terereos-calc (>= 1.0.0~alpha.3), terereos-charmap (>= 1.0.0~alpha.3), terereos-games (>= 1.0.0~alpha.3), terereos-herramientas (>= 1.0.0~alpha.3), terereos-installer (>= 1.0.0~alpha.3), terereos-lector (>= 1.0.0~alpha.3), terereos-mediaplayer (>= 1.0.0~alpha.3), terereos-notas (>= 1.0.0~alpha.3), terereos-notepad (>= 1.0.0~alpha.3), terereos-osk (>= 1.0.0~alpha.3), terereos-paint (>= 1.0.0~alpha.3), terereos-photos (>= 1.0.0~alpha.3), terereos-regedit (>= 1.0.0~alpha.3), terereos-snip (>= 1.0.0~alpha.3), terereos-software (>= 1.0.0~alpha.3), terereos-taskmgr (>= 1.0.0~alpha.3), terereos-wordpad (>= 1.0.0~alpha.3)
+Recommends: terereos-winrun (>= 1.0.0~alpha.3)
 Suggests: terereos-office
 Enhances: terereos
-Filename: pool/main/t/terereos-apps/terereos-apps_1.0.0~alpha.2-1_amd64.deb
-Size: 8140
-MD5sum: 30c43e6aaa24dd0fb691582551beddee
-SHA1: 739668a78c323b86b184e8b7ace3ac0d202ce07b
-SHA256: 78fc5491cc7ce9ec6473e6858c19b9b2c3c6a22b458bee454556e7a2480107cd
+Filename: pool/main/t/terereos-apps/terereos-apps_1.0.0~alpha.3-1_amd64.deb
+Size: 8152
+MD5sum: 88a75df73c2af4c56591679f5e87db7c
+SHA1: bb226616959011aa3f623d0c10d9b58b11508520
+SHA256: d69851b676be4baba072c67382b43b982b91919dfef70e36bee8e8546c990b54
 Section: metapackages
 Priority: optional
 Description: Aplicaciones propias de Tereré OS (metapaquete): Bloc de notas, Calculadora,
@@ -100,17 +100,17 @@ Description: Aplicaciones propias de Tereré OS (metapaquete): Bloc de notas, Ca
  Tereré Office se sugiere y se instala desde el mismo repositorio apt.
 
 Package: terereos-appwiz
-Version: 1.0.0~alpha.2-1
+Version: 1.0.0~alpha.3-1
 Architecture: amd64
 Maintainer: Julio Daniel Alvez <alvezjuliodaniel@gmail.com>
-Installed-Size: 5675
-Depends: libc6 (>= 2.39), libxkbcommon0 (>= 0.5.0), terereos (>= 1.0.0~alpha.2), terereos-installer (>= 1.0.0~alpha.2)
+Installed-Size: 5877
+Depends: libc6 (>= 2.39), libxkbcommon0 (>= 0.5.0), terereos (>= 1.0.0~alpha.3), terereos-installer (>= 1.0.0~alpha.3)
 Suggests: flatpak
-Filename: pool/main/t/terereos-appwiz/terereos-appwiz_1.0.0~alpha.2-1_amd64.deb
-Size: 1858156
-MD5sum: b07c878b5bfa396a8fc0eb9fadf30fb3
-SHA1: 852d7d16b0cbaa31e18faf59ae7de08b8376af3c
-SHA256: d46515a282e7e3b7b11f6705405d12c05b0dfbb75e63fa62389ce0ab186031f5
+Filename: pool/main/t/terereos-appwiz/terereos-appwiz_1.0.0~alpha.3-1_amd64.deb
+Size: 1970008
+MD5sum: 09e4df32c9aee4536e5f256ec1024fb9
+SHA1: d2733a225f11bef3f6587f506ad12ddb348b2bd4
+SHA256: 317b7b62f7138552c24662fc9d314fe8c178b9d6ab884ea9aea96d01ba33b7a8
 Section: admin
 Priority: optional
 Description: Programas y características de Tereré OS
@@ -138,16 +138,16 @@ Description: Claves GPG del repositorio apt de Tereré OS
  la confianza sin intervención manual.
 
 Package: terereos-ayuda
-Version: 1.0.0~alpha.2-1
+Version: 1.0.0~alpha.3-1
 Architecture: amd64
 Maintainer: Julio Daniel Alvez <alvezjuliodaniel@gmail.com>
-Installed-Size: 4602
+Installed-Size: 4798
 Depends: libc6 (>= 2.39), libxkbcommon0 (>= 0.5.0)
-Filename: pool/main/t/terereos-ayuda/terereos-ayuda_1.0.0~alpha.2-1_amd64.deb
-Size: 1472508
-MD5sum: 805e02da3ea40f3ecf2c546f0921a5c7
-SHA1: dd038623473feca86a68f166b3b58190703e071f
-SHA256: 257868f98c38996930d1eca4a0b4861ad89c412e125eaa3501d4e6e9c3a42949
+Filename: pool/main/t/terereos-ayuda/terereos-ayuda_1.0.0~alpha.3-1_amd64.deb
+Size: 1583408
+MD5sum: 947c57e7691b52f1fcd0b9850b09bf95
+SHA1: 5856ddd9e7e46b5afe8ba37f516950517306dbe4
+SHA256: d9c262202df45db422e709d1589b59e8825b7025ead638605e4340920a29c9ba
 Section: doc
 Priority: optional
 Description: Ayuda y soporte técnico de Tereré OS
@@ -157,16 +157,16 @@ Description: Ayuda y soporte técnico de Tereré OS
  desde el menú Inicio, con Win+F1 o con F1 en el Explorador.
 
 Package: terereos-bt
-Version: 1.0.0~alpha.2-1
+Version: 1.0.0~alpha.3-1
 Architecture: amd64
 Maintainer: Julio Daniel Alvez <alvezjuliodaniel@gmail.com>
-Installed-Size: 4782
+Installed-Size: 4970
 Depends: bluez, libc6 (>= 2.39), libxkbcommon0 (>= 0.5.0)
-Filename: pool/main/t/terereos-bt/terereos-bt_1.0.0~alpha.2-1_amd64.deb
-Size: 1521820
-MD5sum: 532a8b361a29cfe63f02add1c989e1c3
-SHA1: 144714cd40fb376caea4b197bdb81b79ed1c0504
-SHA256: ab3f36746eae3688953bc253c1dc1b455d8ff8027885026b1e6158afa70e72df
+Filename: pool/main/t/terereos-bt/terereos-bt_1.0.0~alpha.3-1_amd64.deb
+Size: 1632184
+MD5sum: 1f8665a0a4101b414e6e46da3443e4a1
+SHA1: 75946b20a5c8f70d19388a779643afde4c89d64d
+SHA256: be44736bbb635d44da52758a396484e249dbdc5e99fc4bd3bc0e0f85d3192f55
 Section: utils
 Priority: optional
 Description: Bluetooth de Tereré OS: icono de la bandeja, menú y Dispositivos Bluetooth
@@ -176,17 +176,17 @@ Description: Bluetooth de Tereré OS: icono de la bandeja, menú y Dispositivos 
  Reemplaza a blueman.
 
 Package: terereos-calc
-Version: 1.0.0~alpha.2-1
+Version: 1.0.0~alpha.3-1
 Architecture: amd64
 Maintainer: Julio Daniel Alvez <alvezjuliodaniel@gmail.com>
-Installed-Size: 4692
+Installed-Size: 4888
 Depends: libc6 (>= 2.39), libxkbcommon0 (>= 0.5.0)
 Recommends: wl-clipboard
-Filename: pool/main/t/terereos-calc/terereos-calc_1.0.0~alpha.2-1_amd64.deb
-Size: 1510964
-MD5sum: 5a64d076f0f3c63b471f9407a9fd11de
-SHA1: ef2379263669ff54d11e21723b6758b634779737
-SHA256: 52b540e78ab2f0cf96b1e73e11a22805000841e1b5e1d2059a697aa897f8d9f3
+Filename: pool/main/t/terereos-calc/terereos-calc_1.0.0~alpha.3-1_amd64.deb
+Size: 1622312
+MD5sum: abcdec359a174a56ae2601a1130ae624
+SHA1: c1e22369e5bc94faf4e7c488d04fdb0620f9e8e3
+SHA256: 855ac399b77a1b00fe3b676f330230cb528ff0c1a977eb4348b827b999bf3e25
 Section: utils
 Priority: optional
 Description: Calculadora de Tereré OS
@@ -198,17 +198,17 @@ Description: Calculadora de Tereré OS
  fechas, copiar y pegar y manejo completo con el teclado.
 
 Package: terereos-charmap
-Version: 1.0.0~alpha.2-1
+Version: 1.0.0~alpha.3-1
 Architecture: amd64
 Maintainer: Julio Daniel Alvez <alvezjuliodaniel@gmail.com>
-Installed-Size: 4527
+Installed-Size: 4723
 Depends: libc6 (>= 2.39), libxkbcommon0 (>= 0.5.0)
 Recommends: unicode-data
-Filename: pool/main/t/terereos-charmap/terereos-charmap_1.0.0~alpha.2-1_amd64.deb
-Size: 1451848
-MD5sum: 4fca879769c14357a91bf8fde752643e
-SHA1: 0fe3a052b5008b043ed5e1fd1d85eac18741911c
-SHA256: 93b57d132698de55d251dac0d9ae133e457ef187bcfa800a515a34f398a5204a
+Filename: pool/main/t/terereos-charmap/terereos-charmap_1.0.0~alpha.3-1_amd64.deb
+Size: 1563808
+MD5sum: 8a16bc092f2491e113d8c7ffa970bdbf
+SHA1: c31b5b821278aacf43b8f4581721ef128cc98b02
+SHA256: cc7c1109a2f01b86dc98f90a0d5206f9405f8a4489b4994066bd07c212a4521f
 Section: utils
 Priority: optional
 Description: Mapa de caracteres de Tereré OS
@@ -218,18 +218,18 @@ Description: Mapa de caracteres de Tereré OS
  buscar e ir a un código).
 
 Package: terereos-cmd
-Version: 1.0.0~alpha.2-1
+Version: 1.0.0~alpha.3-1
 Architecture: amd64
 Maintainer: Julio Daniel Alvez <alvezjuliodaniel@gmail.com>
-Installed-Size: 5015
-Depends: libc6 (>= 2.39), libxkbcommon0 (>= 0.5.0), terereos (>= 1.0.0~alpha.2)
+Installed-Size: 5213
+Depends: libc6 (>= 2.39), libxkbcommon0 (>= 0.5.0), terereos (>= 1.0.0~alpha.3)
 Recommends: fonts-dejavu-core, ncurses-term
 Provides: x-terminal-emulator
-Filename: pool/main/t/terereos-cmd/terereos-cmd_1.0.0~alpha.2-1_amd64.deb
-Size: 1612768
-MD5sum: d461b69b57da783057b668e1d11d152b
-SHA1: 8cd3d0256df14468ae8fa91f1374aae709252af2
-SHA256: de8e45cd6b017f65eb6e62f15adab601347638c9df095bcdd3217eb8a818f100
+Filename: pool/main/t/terereos-cmd/terereos-cmd_1.0.0~alpha.3-1_amd64.deb
+Size: 1722972
+MD5sum: 66b95267986eeb271ef02fb0ff8b9355
+SHA1: c68271d56c65c3535637a51cdccbfe7beed28961
+SHA256: fef05f9c93e94ea819eec10f66f3da1ebe29f340603e2450a66444402995936d
 Section: x11
 Priority: optional
 Description: Símbolo del sistema de Tereré OS (terminal)
@@ -243,17 +243,17 @@ Description: Símbolo del sistema de Tereré OS (terminal)
  y reemplaza a foot como terminal de Tereré OS.
 
 Package: terereos-comp
-Version: 1.0.0~alpha.2-1
+Version: 1.0.0~alpha.3-1
 Architecture: amd64
 Maintainer: Julio Daniel Alvez <alvezjuliodaniel@gmail.com>
-Installed-Size: 10635
-Depends: libc6 (>= 2.39), libegl1, libgbm1 (>= 21.3.0~rc1), libinput10 (>= 1.19.1), libpixman-1-0 (>= 0.30.0), libseat1 (>= 0.5.0), libudev1 (>= 183), libxkbcommon0 (>= 0.5.0), terereos (>= 1.0.0~alpha.2), terereos-greeter (>= 1.0.0~alpha.2), xwayland
+Installed-Size: 10644
+Depends: libc6 (>= 2.39), libegl1, libgbm1 (>= 21.3.0~rc1), libinput10 (>= 1.19.1), libpixman-1-0 (>= 0.30.0), libseat1 (>= 0.5.0), libudev1 (>= 183), libxkbcommon0 (>= 0.5.0), terereos (>= 1.0.0~alpha.3), terereos-greeter (>= 1.0.0~alpha.3), xwayland
 Recommends: seatd | systemd, libgl1-mesa-dri, libegl-mesa0
-Filename: pool/main/t/terereos-comp/terereos-comp_1.0.0~alpha.2-1_amd64.deb
-Size: 2872676
-MD5sum: 022c2b8247c215e1c41e2f5b040f0a9c
-SHA1: 2311e24b4462f9451b1f1b46b6d2824fc8192183
-SHA256: 1faf5f04ee58f31794dd65d0ea1cff38eb9e92ffefa3f3b11e9eeecd5f6571db
+Filename: pool/main/t/terereos-comp/terereos-comp_1.0.0~alpha.3-1_amd64.deb
+Size: 2877488
+MD5sum: b62cc32b6723911265053279582225f8
+SHA1: 77aea6f4494844ac9cdfa1b54b71977286001509
+SHA256: ab906f25878afa70a6b15e3965eb2b93413356e2bcddb71c98b880829fcd692e
 Section: x11
 Priority: optional
 Description: Compositor propio de Tereré OS, sobre smithay con XWayland
@@ -267,16 +267,16 @@ Description: Compositor propio de Tereré OS, sobre smithay con XWayland
  automático a Pixman sin GPU 3D).
 
 Package: terereos-energia-applet
-Version: 1.0.0~alpha.2-1
+Version: 1.0.0~alpha.3-1
 Architecture: amd64
 Maintainer: Julio Daniel Alvez <alvezjuliodaniel@gmail.com>
-Installed-Size: 4886
+Installed-Size: 5076
 Depends: libc6 (>= 2.39), libxkbcommon0 (>= 0.5.0), upower
-Filename: pool/main/t/terereos-energia-applet/terereos-energia-applet_1.0.0~alpha.2-1_amd64.deb
-Size: 1553128
-MD5sum: a9682e3d6e07795c9f2afe8f27d5e57d
-SHA1: e23762dc59f30069cb85500a94d23346e6d5850a
-SHA256: 166ad345dabcaf7d837a207e9d730e33c1ee1710ea356c6959458a9d7d56670e
+Filename: pool/main/t/terereos-energia-applet/terereos-energia-applet_1.0.0~alpha.3-1_amd64.deb
+Size: 1663184
+MD5sum: 7d4a36bef919c4264cc560e1a28d253d
+SHA1: 90e9779936461fdf2ddd69c972cc09cc02c17fe6
+SHA256: 8180a220e8b048b9988d6a44ee2fcf870a4386bdfc6b392a7494bb15c7309eb6
 Section: utils
 Priority: optional
 Description: Energía de Tereré OS: icono de batería en la bandeja y globo de batería
@@ -285,17 +285,17 @@ Description: Energía de Tereré OS: icono de batería en la bandeja y globo de 
  Centro de movilidad). Habla con UPower y logind por D-Bus.
 
 Package: terereos-full
-Version: 1.0.0~alpha.2-1
+Version: 1.0.0~alpha.3-1
 Architecture: all
 Maintainer: Julio Daniel Alvez <alvezjuliodaniel@gmail.com>
-Depends: terereos (>= 1.0.0~alpha.2), terereos-comp (>= 1.0.0~alpha.2), terereos-apps (>= 1.0.0~alpha.2), terereos-cmd (>= 1.0.0~alpha.2), pipewire-pulse | pulseaudio, upower, network-manager, terereos-greeter (>= 1.0.0~alpha.2), swayidle, gnome-keyring, libpam-gnome-keyring, hicolor-icon-theme, adwaita-icon-theme
+Depends: terereos (>= 1.0.0~alpha.3), terereos-comp (>= 1.0.0~alpha.3), terereos-apps (>= 1.0.0~alpha.3), terereos-cmd (>= 1.0.0~alpha.3), pipewire-pulse | pulseaudio, upower, network-manager, terereos-greeter (>= 1.0.0~alpha.3), swayidle, gnome-keyring, libpam-gnome-keyring, hicolor-icon-theme, adwaita-icon-theme
 Recommends: terereos-archive-keyring, libnotify-bin, qt6-gtk-platformtheme, qt5-gtk-platformtheme, at-spi2-core
 Suggests: lximage-qt
-Filename: pool/main/t/terereos-full/terereos-full_1.0.0~alpha.2-1_all.deb
-Size: 2572
-MD5sum: c733f75a8837b300311637095333e0b0
-SHA1: 768ad74a50bf169204e2fcd1e838b8333e102f32
-SHA256: fa9e4348c5d3ec39a151e7a4fc9a05f658dff2b127bbae6b629a5532b894c8cc
+Filename: pool/main/t/terereos-full/terereos-full_1.0.0~alpha.3-1_all.deb
+Size: 2576
+MD5sum: 5eb67a0ab5037f6952daa0119f7ba0f0
+SHA1: d0854f4cd4ae9b4bc77daa0c7159ab5542d99ef9
+SHA256: f16f59799e47ba396d1dd856050a4649f9df9033b83edf6fdafd87333d09af31
 Section: metapackages
 Priority: optional
 Description: Escritorio Tereré OS completo: sesión, apps propias y programas recomendados
@@ -305,16 +305,16 @@ Description: Escritorio Tereré OS completo: sesión, apps propias y programas r
  el Visualizador de fotos propio no abre.
 
 Package: terereos-games
-Version: 1.0.0~alpha.2-1
+Version: 1.0.0~alpha.3-1
 Architecture: amd64
 Maintainer: Julio Daniel Alvez <alvezjuliodaniel@gmail.com>
-Installed-Size: 5579
+Installed-Size: 5781
 Depends: libc6 (>= 2.39), libxkbcommon0 (>= 0.5.0)
-Filename: pool/main/t/terereos-games/terereos-games_1.0.0~alpha.2-1_amd64.deb
-Size: 1833256
-MD5sum: 072bba254d6f6566f26c5c5113914f45
-SHA1: 76bb11c1c90ff4565e19b55a7455e846194da102
-SHA256: 42cfd703e2dca4e145d76b9e04580e719e464ef9d303150781f3680047162828
+Filename: pool/main/t/terereos-games/terereos-games_1.0.0~alpha.3-1_amd64.deb
+Size: 1946112
+MD5sum: 369327664012282fce76371b00f09eaa
+SHA1: 66359fd7cc88c06db082dff15f72dd3c1c45179d
+SHA256: 39320f526bff3543d3bd2a67157edf48aec148ee1000832c5a5bd3c7429c8e77
 Section: utils
 Priority: optional
 Description: Juegos de Tereré OS: Buscaminas, Solitario, FreeCell y Spider
@@ -325,17 +325,17 @@ Description: Juegos de Tereré OS: Buscaminas, Solitario, FreeCell y Spider
  doble clic, deshacer y estadísticas. Naipes y dibujos propios.
 
 Package: terereos-greeter
-Version: 1.0.0~alpha.2-1
+Version: 1.0.0~alpha.3-1
 Architecture: amd64
 Maintainer: Julio Daniel Alvez <alvezjuliodaniel@gmail.com>
-Installed-Size: 6220
+Installed-Size: 6339
 Depends: greetd, libc6 (>= 2.39), libpam-modules, libpam-runtime, libpam0g (>= 0.99.7.1), libxkbcommon0 (>= 0.5.0)
-Recommends: terereos-comp (>= 1.0.0~alpha.2)
-Filename: pool/main/t/terereos-greeter/terereos-greeter_1.0.0~alpha.2-1_amd64.deb
-Size: 1962924
-MD5sum: 36ee966c5e62e2b7da4868e27fd91976
-SHA1: 689b8415092d3c841ef8844af143376b0e6daf36
-SHA256: 45ba2144e715294cfb932aff126a41d1581666ca84f4304e3b7e84c95ab64e18
+Recommends: terereos-comp (>= 1.0.0~alpha.3)
+Filename: pool/main/t/terereos-greeter/terereos-greeter_1.0.0~alpha.3-1_amd64.deb
+Size: 2045416
+MD5sum: 4154190402654bb30419d573a0ea0e66
+SHA1: 30f7892d0cbacfe4a3a925a44ea612ba24a02241
+SHA256: b0b51514e3822eb5b1c1da2303aa27a738b8ce97a0633c2b06c4b74ee7c40f3a
 Section: x11
 Priority: optional
 Description: Inicio y bloqueo de sesión de Tereré OS
@@ -350,17 +350,17 @@ Description: Inicio y bloqueo de sesión de Tereré OS
  se puede deshacer con --restaurar.
 
 Package: terereos-herramientas
-Version: 1.0.0~alpha.2-1
+Version: 1.0.0~alpha.3-1
 Architecture: amd64
 Maintainer: Julio Daniel Alvez <alvezjuliodaniel@gmail.com>
-Installed-Size: 16679
-Depends: dosfstools, libarchive-tools, libc6 (>= 2.39), libxkbcommon0 (>= 0.5.0), parted, rsync, terereos (>= 1.0.0~alpha.2), util-linux
+Installed-Size: 17263
+Depends: dosfstools, libarchive-tools, libc6 (>= 2.39), libxkbcommon0 (>= 0.5.0), parted, rsync, terereos (>= 1.0.0~alpha.3), util-linux
 Recommends: wimtools, e2fsprogs
-Filename: pool/main/t/terereos-herramientas/terereos-herramientas_1.0.0~alpha.2-1_amd64.deb
-Size: 2820140
-MD5sum: a0f8daacab749f5e74349c7e796771fc
-SHA1: ebbe4803242d5b162957a98be4fff212d0f66d42
-SHA256: 272fd1750e47a01758b88a82159bcd3f1bcc98449caa31d036817c1d3f165f2a
+Filename: pool/main/t/terereos-herramientas/terereos-herramientas_1.0.0~alpha.3-1_amd64.deb
+Size: 2933944
+MD5sum: efc404e91bd9774dfc8cb85eb28492d3
+SHA1: 295c4cf305783f5ae60904ca719e2ed4ebd63849
+SHA256: 2b2ffbfc6a3feb122ecfe5c8926111cbe942158a9846f9701df5cb153d000a36
 Section: admin
 Priority: optional
 Description: Herramientas del sistema de Tereré OS: Optimizador, Crear USB de arranque,
@@ -373,16 +373,16 @@ Description: Herramientas del sistema de Tereré OS: Optimizador, Crear USB de a
  restauración de los archivos del usuario en otra unidad.
 
 Package: terereos-installer
-Version: 1.0.0~alpha.2-1
+Version: 1.0.0~alpha.3-1
 Architecture: amd64
 Maintainer: Julio Daniel Alvez <alvezjuliodaniel@gmail.com>
-Installed-Size: 5506
-Depends: apt, libc6 (>= 2.39), libxkbcommon0 (>= 0.5.0), pkexec | policykit-1, terereos (>= 1.0.0~alpha.2)
-Filename: pool/main/t/terereos-installer/terereos-installer_1.0.0~alpha.2-1_amd64.deb
-Size: 1802688
-MD5sum: 9d66ec59fe6a700ddb3f47e2c8415740
-SHA1: ab9ef1e79d4d75ecad1acaa2c7626613e2859c4d
-SHA256: e38b13eb2bfb827a3a335988a0021b89fdc5132a73645385824d4ec22725b3f1
+Installed-Size: 5700
+Depends: apt, libc6 (>= 2.39), libxkbcommon0 (>= 0.5.0), pkexec | policykit-1, terereos (>= 1.0.0~alpha.3)
+Filename: pool/main/t/terereos-installer/terereos-installer_1.0.0~alpha.3-1_amd64.deb
+Size: 1915144
+MD5sum: fadd6f948ecab3fb81769a715c546909
+SHA1: a641fcad4f226fd12a9f2fc91d3000e9bc5c2e55
+SHA256: 67c84f3a3c7b9b0470acc50d91f8895a1a2708ebe17dc124b3d29a1da975f16a
 Section: admin
 Priority: optional
 Description: Instalador de programas de Tereré OS (paquetes .deb)
@@ -393,17 +393,17 @@ Description: Instalador de programas de Tereré OS (paquetes .deb)
  ayudante terereos-paquetes que usa «Programas y características».
 
 Package: terereos-lector
-Version: 1.0.0~alpha.2-1
+Version: 1.0.0~alpha.3-1
 Architecture: amd64
 Maintainer: Julio Daniel Alvez <alvezjuliodaniel@gmail.com>
-Installed-Size: 17396
+Installed-Size: 17589
 Depends: libc6 (>= 2.16), libc6 (>= 2.39), libxkbcommon0 (>= 0.5.0)
 Recommends: terereos, cups-client, espeak-ng, xdg-utils, tesseract-ocr, tesseract-ocr-spa
-Filename: pool/main/t/terereos-lector/terereos-lector_1.0.0~alpha.2-1_amd64.deb
-Size: 5031392
-MD5sum: 0f0c32acf5571e632e34b9a566ba22c7
-SHA1: 71851a677a5bd375956e33cecd34fd1d5e3996ac
-SHA256: c114ffbb1254a09c3a6736a10bfdcfebd6b569cfce1c3beb5b57d19f5cbe497f
+Filename: pool/main/t/terereos-lector/terereos-lector_1.0.0~alpha.3-1_amd64.deb
+Size: 5143972
+MD5sum: 9ac59d97b80a99d662b9fbd2b1dfee65
+SHA1: 1e3eda43eb74190ca392c952ad3aae04bc1f2191
+SHA256: 490370810edd15d7bc365d23d9c3ac9c910d6c9be183856402cfcbf88d472d10
 Section: utils
 Priority: optional
 Description: Lector PDF de Tereré OS con PDFium
@@ -411,17 +411,17 @@ Description: Lector PDF de Tereré OS con PDFium
  inspirado en SumatraPDF.
 
 Package: terereos-mediaplayer
-Version: 1.0.0~alpha.2-1
+Version: 1.0.0~alpha.3-1
 Architecture: amd64
 Maintainer: Julio Daniel Alvez <alvezjuliodaniel@gmail.com>
-Installed-Size: 5793
+Installed-Size: 5993
 Depends: gstreamer1.0-plugins-base, gstreamer1.0-plugins-good, libc6 (>= 2.39), libglib2.0-0t64 (>= 2.54.0), libgstreamer-plugins-base1.0-0 (>= 1.0.0), libgstreamer1.0-0 (>= 1.12.0), libxkbcommon0 (>= 0.5.0)
 Recommends: terereos, gstreamer1.0-plugins-bad, gstreamer1.0-libav, gstreamer1.0-pipewire | gstreamer1.0-pulseaudio
-Filename: pool/main/t/terereos-mediaplayer/terereos-mediaplayer_1.0.0~alpha.2-1_amd64.deb
-Size: 1902120
-MD5sum: 3628546950cc4ca58a0072a6647f36da
-SHA1: 4d9747e0d93d3549b864a6c9408a5807506a758a
-SHA256: d9005a92acdf86e24a34122b8b61b30a61939a0823b370ef82c3e290ef75b863
+Filename: pool/main/t/terereos-mediaplayer/terereos-mediaplayer_1.0.0~alpha.3-1_amd64.deb
+Size: 2014564
+MD5sum: 250b3aab79127e4cd97ea72e74cd881c
+SHA1: 8e41a19ab17a369065b1ea65e72d95407c83068b
+SHA256: f0dee7e27006725a4604a1a927b2ec396d44261471b40fc916d9f1d5b99c9704
 Section: video
 Priority: optional
 Description: Reproductor multimedia de Tereré OS
@@ -433,16 +433,16 @@ Description: Reproductor multimedia de Tereré OS
  audio. Reproduce con GStreamer.
 
 Package: terereos-nm-applet
-Version: 1.0.0~alpha.2-1
+Version: 1.0.0~alpha.3-1
 Architecture: amd64
 Maintainer: Julio Daniel Alvez <alvezjuliodaniel@gmail.com>
-Installed-Size: 5757
+Installed-Size: 5960
 Depends: libc6 (>= 2.39), libxkbcommon0 (>= 0.5.0), network-manager
-Filename: pool/main/t/terereos-nm-applet/terereos-nm-applet_1.0.0~alpha.2-1_amd64.deb
-Size: 1879960
-MD5sum: 7d3316dcee68bca4b9caa240cdf74673
-SHA1: 4cb2e0f8b167ce77be9cb0f48e2fc1d3ffeeab15
-SHA256: a23cd7f32e4e135ffb0fddcbab0db01ced145ef162bc859fd9d2c62d15c40a3b
+Filename: pool/main/t/terereos-nm-applet/terereos-nm-applet_1.0.0~alpha.3-1_amd64.deb
+Size: 1992584
+MD5sum: b655f8a3b88fe59de097826523367f7c
+SHA1: 25c9cb6856acce18d30bda820e96c1984fb155e7
+SHA256: 771640e297a7f2f9515b767533d9cf578d463d2e9ff0f7fe1f74e8ea8269e263
 Section: net
 Priority: optional
 Description: Red de Tereré OS: icono de la bandeja y globo de redes (reemplaza a nm-applet)
@@ -451,16 +451,16 @@ Description: Red de Tereré OS: icono de la bandeja y globo de redes (reemplaza 
  Centro de redes). Habla con NetworkManager por D-Bus y reemplaza a nm-applet.
 
 Package: terereos-notas
-Version: 1.0.0~alpha.2-1
+Version: 1.0.0~alpha.3-1
 Architecture: amd64
 Maintainer: Julio Daniel Alvez <alvezjuliodaniel@gmail.com>
-Installed-Size: 4540
+Installed-Size: 4736
 Depends: libc6 (>= 2.39), libxkbcommon0 (>= 0.5.0)
-Filename: pool/main/t/terereos-notas/terereos-notas_1.0.0~alpha.2-1_amd64.deb
-Size: 1459192
-MD5sum: 4a96cb7e9ace7392db49cd63c46ca192
-SHA1: 29361001095fdded089f101bf2db5a594491558c
-SHA256: 760802eabe3a153910ab74444dd065572c085d38b229dc986a072a5ad3db5071
+Filename: pool/main/t/terereos-notas/terereos-notas_1.0.0~alpha.3-1_amd64.deb
+Size: 1569868
+MD5sum: a094033326e54381fc89c97277a5619c
+SHA1: 80ee5753f978a538fce89e82793244428f28a23b
+SHA256: 953c8d14e2ee66af6aac38540e5bc6a0f1cca600114ea895334a6d6efd964db0
 Section: utils
 Priority: optional
 Description: Notas rápidas de Tereré OS
@@ -469,17 +469,17 @@ Description: Notas rápidas de Tereré OS
  ~/.local/share/terereos/notas.toml.
 
 Package: terereos-notepad
-Version: 1.0.0~alpha.2-1
+Version: 1.0.0~alpha.3-1
 Architecture: amd64
 Maintainer: Julio Daniel Alvez <alvezjuliodaniel@gmail.com>
-Installed-Size: 4737
+Installed-Size: 4933
 Depends: cups-client, libc6 (>= 2.39), libxkbcommon0 (>= 0.5.0), python3-cairo
 Recommends: xdg-desktop-portal, fonts-dejavu-core | fonts-noto-mono, wl-clipboard
-Filename: pool/main/t/terereos-notepad/terereos-notepad_1.0.0~alpha.2-1_amd64.deb
-Size: 1529232
-MD5sum: 783b6880eb9e0b120dff61cd8d4eab1a
-SHA1: e52fb8ce0fffc80dbb60c25b5b97a52fb1a9358a
-SHA256: 88c492fc22ef7a6ef4ca984a67737505bcfdc612544cbe2c872cd818dc5a96c1
+Filename: pool/main/t/terereos-notepad/terereos-notepad_1.0.0~alpha.3-1_amd64.deb
+Size: 1640352
+MD5sum: e4097327559f4cb11b70c27862d45c1e
+SHA1: 1b54d4ad62b845c44075dcd5b6e26517ff50ef60
+SHA256: f8dfabe8576ee27bcbdaf89f71085bb24cacf515012ba1a4c92a95196c20a150
 Section: utils
 Priority: optional
 Description: Bloc de notas de Tereré OS
@@ -490,17 +490,17 @@ Description: Bloc de notas de Tereré OS
  al guardar.
 
 Package: terereos-office
-Version: 1.0.0~alpha.2-1
+Version: 1.0.0~alpha.3-1
 Architecture: amd64
 Maintainer: Julio Daniel Alvez <alvezjuliodaniel@gmail.com>
-Installed-Size: 6938
+Installed-Size: 6997
 Depends: fonts-crosextra-caladea, fonts-crosextra-carlito, libc6 (>= 2.39), libreoffice-calc-nogui | libreoffice-calc, libreoffice-impress-nogui | libreoffice-impress, libreoffice-script-provider-python, libreoffice-style-colibre, libreoffice-writer-nogui | libreoffice-writer, libxkbcommon0 (>= 0.5.0)
 Recommends: terereos-lector, libreoffice-l10n-es, hunspell-es, mythes-es, libreoffice-math-nogui | libreoffice-math, fonts-liberation2 | fonts-liberation, xdg-desktop-portal, cups-client, grim, slurp
-Filename: pool/main/t/terereos-office/terereos-office_1.0.0~alpha.2-1_amd64.deb
-Size: 2273360
-MD5sum: 82ff1a53d1b88161d3cd2b174734a702
-SHA1: 7a7d8fdb94fee19f496fa7aa7e20029071d5cc18
-SHA256: 6305ac4990d2ed755d0775f07f4f2305d74d40aea322b1afc631141cef05fdcd
+Filename: pool/main/t/terereos-office/terereos-office_1.0.0~alpha.3-1_amd64.deb
+Size: 2289080
+MD5sum: 3b9e13ba3be0f4f5518447d61879e0b6
+SHA1: 636d1d581d5cbee68d56f1cbe55fe04da2919823
+SHA256: b9c39ec11a11f14500a6d8cef99f8231b4bd1bfa171c54080573578e435c017e
 Section: editors
 Priority: optional
 Description: Tereré Office: Writer, Calc e Impress con cinta sobre el motor de LibreOffice
@@ -512,17 +512,17 @@ Description: Tereré Office: Writer, Calc e Impress con cinta sobre el motor de 
  programas. Los PDF que exporta se abren con el Lector de PDF de Tereré OS.
 
 Package: terereos-osk
-Version: 1.0.0~alpha.2-1
+Version: 1.0.0~alpha.3-1
 Architecture: amd64
 Maintainer: Julio Daniel Alvez <alvezjuliodaniel@gmail.com>
-Installed-Size: 4437
+Installed-Size: 4625
 Depends: libc6 (>= 2.39), libxkbcommon0 (>= 0.5.0)
 Recommends: wtype
-Filename: pool/main/t/terereos-osk/terereos-osk_1.0.0~alpha.2-1_amd64.deb
-Size: 1419560
-MD5sum: 6cfa94ccc88cd1129a5bb7bb81fd64cc
-SHA1: 6812e9079f8839cf9763f4b04030c892e48cb381
-SHA256: f91877481f346fc2a191e91817742ed29ca96c15581073fdd0315e8dbdf06646
+Filename: pool/main/t/terereos-osk/terereos-osk_1.0.0~alpha.3-1_amd64.deb
+Size: 1529200
+MD5sum: 3b1d324eba7dff922fc37ad3e4502d9e
+SHA1: dade7091825728a1fb1519cb06659b0434657e69
+SHA256: e3000c49c5758a0bc2003f36e721be699d25eb42971ee7701945e9cf68134cc0
 Section: utils
 Priority: optional
 Description: Teclado en pantalla de Tereré OS
@@ -530,17 +530,17 @@ Description: Teclado en pantalla de Tereré OS
  pulsaciones en la ventana activa mediante teclado virtual Wayland (wtype).
 
 Package: terereos-paint
-Version: 1.0.0~alpha.2-1
+Version: 1.0.0~alpha.3-1
 Architecture: amd64
 Maintainer: Julio Daniel Alvez <alvezjuliodaniel@gmail.com>
-Installed-Size: 5867
+Installed-Size: 5985
 Depends: libc6 (>= 2.39), libxkbcommon0 (>= 0.5.0)
 Recommends: xdg-desktop-portal, wl-clipboard
-Filename: pool/main/t/terereos-paint/terereos-paint_1.0.0~alpha.2-1_amd64.deb
-Size: 1955920
-MD5sum: b1ff8392e0a7910953bacd7f90ac8184
-SHA1: e6171b1f13034d996136059b3ca84ef333e3737e
-SHA256: 37818b00b2f9100d7710da36fdafc162d0737d464dd747ca3909e68cfb276e22
+Filename: pool/main/t/terereos-paint/terereos-paint_1.0.0~alpha.3-1_amd64.deb
+Size: 2036412
+MD5sum: 1083d6998fd8581cdb1036bc55fa0d08
+SHA1: 1ac6b38adeedbe0bb02cae9a5fad6aa7fc9360ae
+SHA256: 950b414e0e773f50eefd7533a7f2c07a18bff3cded3def889db9cf143963f075
 Section: utils
 Priority: optional
 Description: Dibujo: editor de imágenes de Tereré OS
@@ -552,17 +552,17 @@ Description: Dibujo: editor de imágenes de Tereré OS
  cuadrícula. Abre PNG, JPEG, GIF, BMP y WebP; guarda PNG, JPEG y BMP.
 
 Package: terereos-photos
-Version: 1.0.0~alpha.2-1
+Version: 1.0.0~alpha.3-1
 Architecture: amd64
 Maintainer: Julio Daniel Alvez <alvezjuliodaniel@gmail.com>
-Installed-Size: 5230
+Installed-Size: 5344
 Depends: libc6 (>= 2.39), libxkbcommon0 (>= 0.5.0)
 Recommends: xdg-desktop-portal, wl-clipboard
-Filename: pool/main/t/terereos-photos/terereos-photos_1.0.0~alpha.2-1_amd64.deb
-Size: 1719544
-MD5sum: 917c4011b2d350b04d9155a8da05c1a7
-SHA1: 426af641401ef0aa8e38f0339a88e047aa8828d5
-SHA256: a169006b7da937d2403db3e853abf1f41d5b76a31fba875e5061d5e2989d5fbf
+Filename: pool/main/t/terereos-photos/terereos-photos_1.0.0~alpha.3-1_amd64.deb
+Size: 1799348
+MD5sum: 3efaad6dc1cdda58f32bd98dc0b87126
+SHA1: 6a369d2f8a7b82b2cfb2ece4b1b866a59dbc19b2
+SHA256: ff8a38f9d0b9e6f320b0739e495dc5b8895c62d00f15a66ce79660261f5e8527
 Section: utils
 Priority: optional
 Description: Visualizador de fotos de Tereré OS
@@ -573,16 +573,16 @@ Description: Visualizador de fotos de Tereré OS
  copiar, abrir con otra app, propiedades y fondo de escritorio.
 
 Package: terereos-regedit
-Version: 1.0.0~alpha.2-1
+Version: 1.0.0~alpha.3-1
 Architecture: amd64
 Maintainer: Julio Daniel Alvez <alvezjuliodaniel@gmail.com>
-Installed-Size: 5070
-Depends: libc6 (>= 2.39), libxkbcommon0 (>= 0.5.0), terereos (>= 1.0.0~alpha.2)
-Filename: pool/main/t/terereos-regedit/terereos-regedit_1.0.0~alpha.2-1_amd64.deb
-Size: 1636572
-MD5sum: 58428d3dcf195f2cbe05a7dd9d72108c
-SHA1: 5105d56372fbdc19075beba1cdf6c5ee481d65fe
-SHA256: e40566fd13536d11fcc3e52a3f97f45f605f00997273baae6e1ed2801dd259b9
+Installed-Size: 5267
+Depends: libc6 (>= 2.39), libxkbcommon0 (>= 0.5.0), terereos (>= 1.0.0~alpha.3)
+Filename: pool/main/t/terereos-regedit/terereos-regedit_1.0.0~alpha.3-1_amd64.deb
+Size: 1746700
+MD5sum: 47a3e8cac16aa7e8d529452ad82cae7b
+SHA1: 8e1187213a66438e3c2bce3e109dba6a7cdb2b51
+SHA256: 1dc8fc8b73eee8fdaa5e44dd38cd895cfb39969be4e9d24e1a6945ab1bf67c76
 Section: admin
 Priority: optional
 Description: Editor del Registro de Tereré OS
@@ -594,17 +594,17 @@ Description: Editor del Registro de Tereré OS
  HKEY_LOCAL_MACHINE piden permiso con Control de cuentas de usuario.
 
 Package: terereos-setup
-Version: 1.0.0~alpha.2-2
+Version: 1.0.0~alpha.3-1
 Architecture: amd64
 Maintainer: Julio Daniel Alvez <alvezjuliodaniel@gmail.com>
-Installed-Size: 4580
+Installed-Size: 4778
 Depends: dosfstools, e2fsprogs, libc6 (>= 2.39), libxkbcommon0 (>= 0.5.0), parted, squashfs-tools, sudo, util-linux
 Recommends: network-manager, greetd, unattended-upgrades
-Filename: pool/main/t/terereos-setup/terereos-setup_1.0.0~alpha.2-2_amd64.deb
-Size: 1514248
-MD5sum: f213e4028f41d1c9ec368445fdda6762
-SHA1: 51652fd025438b8a12ca1d90174a64ef10037a5e
-SHA256: 0209a6a0bc1d2eeedfceef8e4b9be5f2b6ede13b120295d0677bbb690df096f6
+Filename: pool/main/t/terereos-setup/terereos-setup_1.0.0~alpha.3-1_amd64.deb
+Size: 1628952
+MD5sum: e63c8038b1a919c60bb053f9135d0d6f
+SHA1: 3181ef921857a81591bcd810295cd0879252e5bc
+SHA256: 7faf0176286c11c29d754facef1f211a13e2394df40d9f653a43d12e44f01b8c
 Section: admin
 Priority: optional
 Description: Programa de instalación y configuración inicial de Tereré OS
@@ -614,17 +614,17 @@ Description: Programa de instalación y configuración inicial de Tereré OS
  inalámbrica).
 
 Package: terereos-snip
-Version: 1.0.0~alpha.2-1
+Version: 1.0.0~alpha.3-1
 Architecture: amd64
 Maintainer: Julio Daniel Alvez <alvezjuliodaniel@gmail.com>
-Installed-Size: 5685
+Installed-Size: 5885
 Depends: libc6 (>= 2.39), libxkbcommon0 (>= 0.5.0)
 Recommends: xdg-desktop-portal, wl-clipboard
-Filename: pool/main/t/terereos-snip/terereos-snip_1.0.0~alpha.2-1_amd64.deb
-Size: 1869660
-MD5sum: 843a6730fc221f8305322cdaeb6fed00
-SHA1: 32572c12f22bce6bd262b98699e23b211da43028
-SHA256: 43142386f9f388d38eb109a8906cf69561bdc614e68aa31ed33fe029cb5d6c5a
+Filename: pool/main/t/terereos-snip/terereos-snip_1.0.0~alpha.3-1_amd64.deb
+Size: 1981000
+MD5sum: e503e1e9ba4f67b6d1621af310229c4d
+SHA1: 75e36f2f5a87b943fa587b8ff08acc69a76c943d
+SHA256: e3fea074b1e6d6b5dfded0c08dbc5fad9f05e6baccb4be7586538c4c6212381d
 Section: utils
 Priority: optional
 Description: Recortes de Tereré OS: capturas de pantalla con marcado
@@ -634,17 +634,17 @@ Description: Recortes de Tereré OS: capturas de pantalla con marcado
  abren.
 
 Package: terereos-software
-Version: 1.0.0~alpha.2-1
+Version: 1.0.0~alpha.3-1
 Architecture: amd64
 Maintainer: Julio Daniel Alvez <alvezjuliodaniel@gmail.com>
-Installed-Size: 5646
-Depends: apt, libc6 (>= 2.39), libxkbcommon0 (>= 0.5.0), terereos (>= 1.0.0~alpha.2), terereos-installer (>= 1.0.0~alpha.2)
+Installed-Size: 5848
+Depends: apt, libc6 (>= 2.39), libxkbcommon0 (>= 0.5.0), terereos (>= 1.0.0~alpha.3), terereos-installer (>= 1.0.0~alpha.3)
 Recommends: appstream
-Filename: pool/main/t/terereos-software/terereos-software_1.0.0~alpha.2-1_amd64.deb
-Size: 1850352
-MD5sum: f583810667990a49339276976e9f86e8
-SHA1: 8ebd3d45aaabc2ef032ddb3991311de479f6ec26
-SHA256: 33e44f81bc7b9e19c43d91894b7bd54e7468dba644c0941f5f3c3b46b5cda21d
+Filename: pool/main/t/terereos-software/terereos-software_1.0.0~alpha.3-1_amd64.deb
+Size: 1962572
+MD5sum: 5583bf7fc44992b2b4315cf6f5674212
+SHA1: 6368208bc462a5a60dc3846bd7b2d2d4c28c63df
+SHA256: 30a303932cd105e6a85474604ae44168a61ea4f97e97be65419d026cef64647e
 Section: admin
 Priority: optional
 Description: Centro de software de Tereré OS
@@ -654,16 +654,16 @@ Description: Centro de software de Tereré OS
  Educación, Electrónica, Programación, Juegos y Utilidades).
 
 Package: terereos-taskmgr
-Version: 1.0.0~alpha.2-1
+Version: 1.0.0~alpha.3-1
 Architecture: amd64
 Maintainer: Julio Daniel Alvez <alvezjuliodaniel@gmail.com>
-Installed-Size: 5734
+Installed-Size: 5927
 Depends: libc6 (>= 2.39), libxkbcommon0 (>= 0.5.0)
-Filename: pool/main/t/terereos-taskmgr/terereos-taskmgr_1.0.0~alpha.2-1_amd64.deb
-Size: 1876560
-MD5sum: 0a0c0bc97225f631b23114b618b4946b
-SHA1: bc07ee0cabea0dd6c128fc845e9e056dfffe6ae8
-SHA256: 4dfe748547967b2a97d23a074c4b911226843312df5614b49f6847c816f43125
+Filename: pool/main/t/terereos-taskmgr/terereos-taskmgr_1.0.0~alpha.3-1_amd64.deb
+Size: 1987788
+MD5sum: 6dc68a88d1913dd173e23576b847ceaf
+SHA1: 38776a2ece16d3494ce4df023aff8fcda1ed4e74
+SHA256: d45c2ee982eee2f046af301d5aa55813400b9c5f5508e8d1ac387cbf5872d89c
 Section: utils
 Priority: optional
 Description: Administrador de tareas de Tereré OS
@@ -673,16 +673,16 @@ Description: Administrador de tareas de Tereré OS
  de memoria. Se abre con Ctrl+Mayús+Esc.
 
 Package: terereos-vol-applet
-Version: 1.0.0~alpha.2-1
+Version: 1.0.0~alpha.3-1
 Architecture: amd64
 Maintainer: Julio Daniel Alvez <alvezjuliodaniel@gmail.com>
-Installed-Size: 4925
+Installed-Size: 5114
 Depends: libc6 (>= 2.39), libxkbcommon0 (>= 0.5.0), pipewire-pulse | pulseaudio
-Filename: pool/main/t/terereos-vol-applet/terereos-vol-applet_1.0.0~alpha.2-1_amd64.deb
-Size: 1566008
-MD5sum: f0022d87ede18458dc491d956437ba93
-SHA1: d1a8d90a6e5d762096538ea0cf6adf5a16858332
-SHA256: 0ce5c134b5c4f6baeab133b0bedb208ec66d315849d74dd50dfa9d1054659924
+Filename: pool/main/t/terereos-vol-applet/terereos-vol-applet_1.0.0~alpha.3-1_amd64.deb
+Size: 1676256
+MD5sum: d239cfee51ffed5da848fe8352cdfc14
+SHA1: 0aa91da331e31e2382ae9980f1b46f815353185a
+SHA256: 87a3b126b8f8d7926e55cc4c0e37b8e8a9c4503d2ef5fdf48d7c198c4ad3bfb5
 Section: sound
 Priority: optional
 Description: Volumen de Tereré OS: icono de altavoces en la bandeja y control de volumen
@@ -691,17 +691,17 @@ Description: Volumen de Tereré OS: icono de altavoces en la bandeja y control d
  por PulseAudio.
 
 Package: terereos-winrun
-Version: 1.0.0~alpha.2-1
+Version: 1.0.0~alpha.3-1
 Architecture: amd64
 Maintainer: Julio Daniel Alvez <alvezjuliodaniel@gmail.com>
-Installed-Size: 4520
+Installed-Size: 4708
 Depends: libc6 (>= 2.39), libxkbcommon0 (>= 0.5.0), wine
 Recommends: wine32, fonts-wine, terereos-installer
-Filename: pool/main/t/terereos-winrun/terereos-winrun_1.0.0~alpha.2-1_amd64.deb
-Size: 1448036
-MD5sum: ae046392546e30b44fd09915d2c5691b
-SHA1: f5246f7171d297170ff665c2473d1a42e8039322
-SHA256: 1a91bda1402e0a62af0c7915850692fd81e6ebaeff701d0f46420912ba2b948b
+Filename: pool/main/t/terereos-winrun/terereos-winrun_1.0.0~alpha.3-1_amd64.deb
+Size: 1558480
+MD5sum: 2a4052ac3a448e598096dc4a2bee351c
+SHA1: 18346ddd2edb6f07b230c1a7b23e1abeb5aa0a21
+SHA256: 62b510247553d43c589d9dbe2dbc372c96a5eed3245f985b403debcf88ad190c
 Section: otherosfs
 Priority: optional
 Description: Abre programas de Windows (.exe, .msi) con Wine, cada uno en su prefijo
@@ -713,18 +713,18 @@ Description: Abre programas de Windows (.exe, .msi) con Wine, cada uno en su pre
  instalarlo la primera vez que se abre un programa de 32 bits.
 
 Package: terereos-wordpad
-Version: 1.0.0~alpha.2-1
+Version: 1.0.0~alpha.3-1
 Architecture: amd64
 Maintainer: Julio Daniel Alvez <alvezjuliodaniel@gmail.com>
-Installed-Size: 6154
+Installed-Size: 6267
 Depends: libc6 (>= 2.39), libxkbcommon0 (>= 0.5.0)
 Recommends: xdg-desktop-portal, fonts-crosextra-carlito, fonts-liberation2, cups-client
 Suggests: terereos-paint, xdg-utils
-Filename: pool/main/t/terereos-wordpad/terereos-wordpad_1.0.0~alpha.2-1_amd64.deb
-Size: 2051460
-MD5sum: ba52b0c46d3eaa3000bf2c2609dfee07
-SHA1: 11323f8eb47fc621cc57f87c53e7a5b60b647bfd
-SHA256: f4d40fe8ad0196ff30fce65e0b5af4cbd3af25c2a3cd5cf7d1a67434dd1341b6
+Filename: pool/main/t/terereos-wordpad/terereos-wordpad_1.0.0~alpha.3-1_amd64.deb
+Size: 2130836
+MD5sum: 3f32e6bc20f6ac2585725fe54413b713
+SHA1: 1c622c793ca201113d2b41978c689e5a6b17231e
+SHA256: bf36144e0f64f02d32dd846856409c5fa3633f39d729eae68ea2e90225f44e90
 Section: editors
 Priority: optional
 Description: Editor de documentos con formato, de Tereré OS
